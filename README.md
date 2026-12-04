@@ -35,7 +35,7 @@ Total: **24,877** lines of code across **103** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 102 · **Forks**: 1 · **Open issues**: 7 · **Contributors**: 1
+- **Stars**: 103 · **Forks**: 1 · **Open issues**: 7 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **24,877** lines of code across **103** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-04 | 2 | 0 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-04 | 2 | 0 | 0 | 0 | 0 | 15 |
-| last180d | 2026-06-06 | 5 | 0 | 0 | 1 | 0 | 41 |
-| 360d | 2025-12-08 | 9 | 0 | 0 | 6 | 1 | 161 |
-| last720d | 2024-12-13 | 9 | 0 | 0 | 6 | 1 | 200 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 9 | 0 | 0 | 6 | 1 | 0 |
+| last720d | 2024-12-14 | 9 | 0 | 0 | 6 | 1 | 200 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for gorae lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:19:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:52:03Z._
